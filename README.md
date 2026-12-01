@@ -31,6 +31,6 @@ A Google Reader style RSS reader for the Mac browser. Started 2026-11-15.
 
 ## Hosting
 
-https://cesarxdesign.github.io/BrainFodder/, GitHub Pages from `main` of `cesarxdesign/BrainFodder` (public). No build step, no server: fetching happens on Cesar's Mac.
+https://cesarxgarcia.github.io/BrainFodder/, GitHub Pages from `main` of `cesarxgarcia/BrainFodder` (public). No build step, no server: fetching happens on Cesar's Mac.
 
 On a new Mac: run `helper/install.sh`, be signed in to Claude Code, and allow Chrome's "access other apps and services on this device" prompt on the first Fetch.
