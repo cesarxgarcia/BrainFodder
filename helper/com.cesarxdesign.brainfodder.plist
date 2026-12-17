@@ -4,7 +4,7 @@
 <dict>
   <key>Label</key><string>com.cesarxdesign.brainfodder</string>
   <key>ProgramArguments</key>
-  <array><string>/usr/bin/python3</string><string>/Users/cgair/Claude/BrainFodder/helper/helper.py</string></array>
+  <array><string>/usr/bin/python3</string><string>/Users/cgair/Claude/Sides/BrainFodder/BrainFodder/helper/helper.py</string></array>
   <!-- macOS holds the port; the helper only starts when the Fetch button connects, and quits when the job is answered -->
   <key>Sockets</key>
   <dict>
